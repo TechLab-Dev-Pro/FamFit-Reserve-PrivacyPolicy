@@ -16,7 +16,12 @@
   }
   h1 { font-size: 28px; font-weight: 800; margin-bottom: 4px; color: #6B4EFF; }
   .updated { color: #777; font-size: 14px; margin-bottom: 32px; }
+  nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-bottom: 28px; font-size: 14px; }
+  nav a[aria-current] { color: #1a1a2e; font-weight: 700; text-decoration: none; }
+  section { scroll-margin-top: 120px; }
   h2 { font-size: 19px; font-weight: 700; margin-top: 34px; margin-bottom: 8px; }
+  h3 { font-size: 15px; font-weight: 700; margin: 18px 0 6px; }
+  .box h3:first-child { margin-top: 0; }
   p, li { font-size: 15px; }
   ul { padding-left: 22px; }
   li { margin-bottom: 6px; }
@@ -33,54 +38,467 @@
 </head>
 <body>
 
-<h1>Zásady ochrany súkromia</h1>
-<div class="updated">Aplikácia FamFit Reserve · Naposledy aktualizované: 10. júla 2026</div>
+<nav>
+  <a href="#sk" lang="sk">Slovenčina</a>
+  <a href="#en" lang="en">English</a>
+  <a href="#de" lang="de">Deutsch</a>
+  <a href="#fr" lang="fr">Français</a>
+</nav>
 
-<p>Tieto zásady vysvetľujú, aké údaje aplikácia <strong>FamFit Reserve</strong> spracúva, prečo a ako s nimi nakladáme. Ochranu vášho súkromia berieme vážne a zbierame len to, čo je nevyhnutné na fungovanie rezervačného systému.</p>
+<section id="sk" lang="sk" data-title="Zásady ochrany súkromia — FamFit Reserve">
+<h1>Zásady ochrany súkromia</h1>
+<div class="updated">Aplikácia FamFit Reserve · Platí od: 30. decembra 2026</div>
+
+<p>Tieto zásady vysvetľujú, aké osobné údaje aplikácia <strong>FamFit Reserve</strong> spracúva, prečo, kde sú uložené a aké máte práva. Spracúvame len to, čo treba na fungovanie rezervácií. Údaje nepredávame, reklamy nezobrazujeme a vaše správanie na reklamné účely nesledujeme.</p>
+
+<h2>Kto za údaje zodpovedá</h2>
+<p>Prevádzkovateľom aplikácie je Michal Mokrý. Vo veciach súkromia nám píšte na <a href="mailto:techlabdevpro@gmail.com">techlabdevpro@gmail.com</a>. Ďalšie údaje o prevádzkovateľovi nájdete <a href="#o-prevadzkovatelovi">na konci stránky</a>.</p>
+<p>Aplikáciu používajú poskytovatelia služieb (napríklad tréneri) a ich klienti. Za údaje, ktoré si poskytovateľ vedie o svojich klientoch, napríklad za poznámky a prehľad termínov, zodpovedá on. My ich preňho len ukladáme.</p>
 
 <h2>Aké údaje spracúvame</h2>
 <div class="box">
+<h3>Účet</h3>
 <ul>
-  <li><strong>Prihlasovací e-mail</strong> — slúži výhradne na prihlásenie do vášho účtu.</li>
-  <li><strong>Prezývka</strong> — meno, pod ktorým vás vidia ostatní používatelia (napr. váš poskytovateľ služby).</li>
-  <li><strong>Rezervácie a termíny</strong> — dátumy, časy a typy služieb, ktoré si vytvoríte alebo prijmete.</li>
-  <li><strong>Nastavenia profilu</strong> — napríklad zvolený avatar, veľkosť písma či poznámka pre klientov.</li>
-  <li><strong>Technický identifikátor zariadenia</strong> — na doručovanie oznámení (push notifikácií).</li>
+  <li><strong>E-mail</strong> slúži na prihlásenie a obnovu hesla. Ostatní používatelia ho nevidia.</li>
+  <li><strong>Heslo</strong> ukladá Google len ako odtlačok, z ktorého sa nedá prečítať. My ho nepoznáme.</li>
+  <li><strong>Prezývku a avatar</strong> vidia ľudia, s ktorými ste alebo ste boli v aplikácii prepojení, a tí, medzi ktorými a vami čaká žiadosť o prepojenie.</li>
+  <li><strong>Typ účtu, jazyk aplikácie a dátum registrácie.</strong></li>
+</ul>
+<h3>Rezervácie a kalendár</h3>
+<ul>
+  <li><strong>Rezervácie a skupinové termíny</strong>: služba, dátum, čas, dĺžka, cena a stav. Vidí ich klient a jeho poskytovateľ. Ostatní klienti vidia len to, že je čas obsadený, a pri skupinovom termíne počet obsadených miest.</li>
+  <li><strong>Poznámka k rezervácii a správa k žiadosti o prepojenie</strong>, ak ich napíšete. Vidí ich poskytovateľ, ktorému sú určené.</li>
+  <li><strong>Osobné udalosti</strong>, ktoré si zapíšete do kalendára. V aplikácii ich vidíte len vy.</li>
+</ul>
+<h3>Údaje poskytovateľa</h3>
+<ul>
+  <li><strong>Profil</strong>: druh podnikania, pracovné hodiny, služby, pravidlá rezervácií a oznam pre klientov. Vidia ho jeho klienti. Ceny sa im zobrazia, len ak to poskytovateľ zapne.</li>
+  <li><strong>Neprítomnosť</strong>, napríklad dovolenka. Klienti vidia len to, že sa v daný deň nedá rezervovať.</li>
+  <li><strong>Súkromné poznámky ku klientom.</strong> V aplikácii ich vidí len poskytovateľ.</li>
+  <li><strong>Predplatné Pro</strong>: druh, platnosť a číslo nákupu v obchode. Platbu spracúva Apple alebo Google. Údaje o vašej karte nedostaneme.</li>
+</ul>
+<h3>Technické údaje</h3>
+<ul>
+  <li><strong>Identifikátor zariadenia</strong> na doručovanie oznámení.</li>
+  <li><strong>IP adresa a typ zariadenia pri prihlásení.</strong> Google ich uchováva niekoľko týždňov, aby chránil účty pred zneužitím.</li>
+  <li><strong>Overenie pravosti aplikácie</strong> cez Google Play Integrity alebo Apple App Attest. Bráni tomu, aby sa k údajom dostali falošné aplikácie.</li>
+  <li><strong>Fotoaparát</strong> používame len na prečítanie QR kódu. Obraz neukladáme ani neodosielame. V Androide kód číta súčasť od Googlu (ML Kit), ktorá Googlu posiela technické údaje o zariadení a o svojom fungovaní, nie obraz.</li>
+  <li><strong>Kópia rozvrhu v telefóne</strong>, aby ste ho videli aj bez internetu. Odstráni sa odinštalovaním aplikácie.</li>
 </ul>
 </div>
 
-<h2>Čo NEspracúvame</h2>
-<p>Aplikácia <strong>nevyžaduje</strong> vaše skutočné meno, adresu, telefónne číslo ani platobné údaje. Nepredávame ani neposkytujeme vaše údaje tretím stranám na reklamné účely.</p>
+<h2>Údaje o zdraví</h2>
+<p>Aplikácia nie je určená na vedenie zdravotnej dokumentácie. Informáciu o zdraví, napríklad o zranení, píšte do poznámky len vtedy, keď je pre termín naozaj potrebná.</p>
+<p>Poskytovateľ si smie takýto údaj o klientovi zapísať len s jeho výslovným súhlasom. Klient ho môže požiadať, aby mu poznámky ukázal, opravil alebo zmazal.</p>
 
 <h2>Prečo údaje spracúvame</h2>
 <ul>
-  <li>Aby ste sa mohli prihlásiť a používať svoj účet.</li>
-  <li>Aby fungovali rezervácie medzi vami a vaším poskytovateľom služby.</li>
-  <li>Aby sme vám mohli posielať oznámenia o vašich termínoch (ak si ich zapnete).</li>
+  <li><strong>Aby fungoval váš účet, rezervácie, oznámenia o termínoch a predplatné.</strong> Právnym základom je zmluva o používaní aplikácie (čl. 6 ods. 1 písm. b) GDPR). Oznámenia si môžete kedykoľvek vypnúť v nastaveniach telefónu.</li>
+  <li><strong>Aby bola aplikácia bezpečná</strong> a vedeli sme nájsť a opraviť chyby. Právnym základom je náš oprávnený záujem (čl. 6 ods. 1 písm. f) GDPR).</li>
+  <li><strong>Údaje o zdraví</strong>, ak ich do aplikácie sami napíšete, spracúvame len s vaším výslovným súhlasom (čl. 9 ods. 2 písm. a) GDPR). Odvolať ho môžete e-mailom.</li>
+</ul>
+<p>Automatické rozhodovanie ani profilovanie nepoužívame.</p>
+
+<h2>Komu sa údaje dostanú</h2>
+<ul>
+  <li><strong>Vášmu poskytovateľovi alebo klientovi</strong>, v rozsahu opísanom vyššie.</li>
+  <li><strong>Spoločnosti Google</strong>, ktorá pre nás prevádzkuje databázu, server, prihlasovanie a doručovanie oznámení (služba Firebase).</li>
+  <li><strong>Spoločnostiam Apple a Google</strong> ako prevádzkovateľom obchodov s aplikáciami a platieb. Apple doručuje aj oznámenia na iPhone.</li>
+  <li><strong>Úradom</strong>, ak nám to prikazuje zákon.</li>
 </ul>
 
 <h2>Kde sú údaje uložené</h2>
-<p>Údaje sú bezpečne uložené v službe <strong>Google Firebase</strong> na serveroch v Európskej únii (región Zürich, Švajčiarsko). Prístup k nim je chránený a riadi sa prísnymi bezpečnostnými pravidlami — každý používateľ má prístup len k svojim vlastným údajom.</p>
+<ul>
+  <li><strong>Databáza a server</strong> sú v Zürichu vo Švajčiarsku. Švajčiarsko nie je členom Európskej únie, Európska komisia však uznala, že osobné údaje chráni primerane.</li>
+  <li><strong>Prihlasovacie údaje</strong> (e-mail, odtlačok hesla, IP adresa) spracúva Google v USA. Oznámenia tiež môžu prechádzať cez servery mimo Európskej únie.</li>
+</ul>
+<p>Google je zapojený do Rámca ochrany osobných údajov medzi EÚ a USA (Data Privacy Framework) a na prenos údajov používa aj štandardné zmluvné doložky. Údaje sa prenášajú aj ukladajú zašifrované.</p>
 
-<h2>Oznámenia (notifikácie)</h2>
-<p>Aplikácia môže posielať oznámenia o nových či nadchádzajúcich rezerváciách. Oznámenia si môžete kedykoľvek vypnúť v nastaveniach aplikácie alebo vo vašom zariadení.</p>
+<h2>Ako dlho údaje uchovávame</h2>
+<ul>
+  <li>Údaje účtu, rezervácie a kalendár uchovávame, kým máte účet.</li>
+  <li>Technické záznamy servera bez mien a e-mailov sa mažú spravidla po 30 dňoch.</li>
+  <li>Po zmazaní účtu zmiznú údaje z databázy hneď. Zo záložných systémov Googlu sa odstránia najneskôr do 180 dní.</li>
+</ul>
 
-<h2>Zmazanie účtu a údajov</h2>
+<h2 id="zmazanie-uctu">Zmazanie účtu a údajov</h2>
 <div class="box">
-<p>Svoj účet a všetky súvisiace údaje môžete kedykoľvek zmazať priamo v aplikácii cez <strong>Profil → Zmazať účet</strong>. Po zmazaní sú vaše osobné údaje (e-mail, prezývka, rezervácie, nastavenia) natrvalo odstránené z našej databázy.</p>
+<p><strong>V aplikácii:</strong> Profil → Zmazať účet. Z bezpečnostných dôvodov treba zadať heslo.</p>
+<p><strong>Bez aplikácie:</strong> napíšte nám na <a href="mailto:techlabdevpro@gmail.com?subject=Zmazanie%20%C3%BA%C4%8Dtu">techlabdevpro@gmail.com</a> z e-mailu, ktorým sa prihlasujete, a do predmetu dajte „Zmazanie účtu“. Účet zmažeme do 30 dní. Rovnako môžete požiadať o zmazanie len niektorých údajov.</p>
+<p><strong>Ak ste klient</strong>, zmaže sa váš účet, osobné udalosti, prepojenia s poskytovateľmi aj ich poznámky o vás, budúce rezervácie a prihlásenia na termíny. Poskytovateľ dostane správu, že sú zrušené. Termíny, ktoré už boli, mu ostanú v evidencii, ale bez vášho mena, poznámky a označenia účtu.</p>
+<p><strong>Ak ste poskytovateľ</strong>, zmaže sa váš účet, profil, služby, neprítomnosti, poznámky ku klientom a všetky rezervácie a skupinové termíny, ktoré u vás klienti mali alebo majú. Klientom s budúcim termínom príde správa, že je zrušený.</p>
+<p><strong>Predplatné Pro sa zmazaním účtu nezruší.</strong> Zrušte ho v nastaveniach App Store alebo Google Play, inak sa bude účtovať ďalej.</p>
 </div>
 
+<h2>Vaše práva</h2>
+<p>Môžete nás požiadať, aby sme vám ukázali údaje, ktoré o vás máme, a dali vám ich kópiu, opravili ich, zmazali, obmedzili ich spracúvanie alebo ich preniesli inam. Môžete namietať proti spracúvaniu a odvolať súhlas. Stačí napísať na <a href="mailto:techlabdevpro@gmail.com">techlabdevpro@gmail.com</a>, odpovieme najneskôr do jedného mesiaca. Ak ide o poznámky poskytovateľa, obráťte sa priamo naňho.</p>
+<p>Ak si myslíte, že s údajmi zaobchádzame nesprávne, môžete podať sťažnosť na <a href="https://dataprotection.gov.sk">Úrad na ochranu osobných údajov Slovenskej republiky</a> alebo na podobný úrad v krajine, kde žijete.</p>
+
 <h2>Deti</h2>
-<p>Aplikácia nie je určená deťom mladším ako 16 rokov. Vedome nezbierame údaje od detí.</p>
+<p>Aplikácia nie je určená deťom mladším ako 16 rokov. Ak zistíme, že si účet vytvorilo mladšie dieťa, zmažeme ho.</p>
 
 <h2>Zmeny týchto zásad</h2>
-<p>Tieto zásady môžeme z času na čas aktualizovať. Dátum poslednej aktualizácie je uvedený v hornej časti stránky.</p>
+<p>Keď zásady zmeníme, zverejníme nové znenie na tejto stránke a uvedieme, odkedy platí. Ak sa jazykové verzie líšia, platí slovenská.</p>
 
-<h2>Kontakt</h2>
-<p>V prípade otázok ohľadom ochrany súkromia nás môžete kontaktovať na adrese:<br>
-<strong>techlabdevpro@gmail.com</strong></p>
+<h2 id="o-prevadzkovatelovi">O prevádzkovateľovi</h2>
+<p>Michal Mokrý<br>
+Zápis v registri: Živnostenský register, Okresný úrad Prievidza, číslo 340-54412<br>
+E-mail: <a href="mailto:techlabdevpro@gmail.com">techlabdevpro@gmail.com</a><br>
+Adresa a telefón: na stránke aplikácie v <a href="https://apps.apple.com/sk/app/id6808959840">App Store</a>, v časti Provider. Adresa je aj v <a href="https://play.google.com/store/apps/details?id=com.famfit.reserve&amp;hl=sk">Google Play</a>, v časti O vývojárovi.</p>
+<p>Orgán dozoru nad poskytovaním služieb: Slovenská obchodná inšpekcia, Inšpektorát SOI pre Trenčiansky kraj, Hurbanova 59, 911&nbsp;01 Trenčín</p>
 
 <footer>© 2026 FamFit Reserve. Všetky práva vyhradené.</footer>
+</section>
+
+<section id="en" lang="en" data-title="Privacy Policy — FamFit Reserve">
+<h1>Privacy Policy</h1>
+<div class="updated">FamFit Reserve app · Effective from: 30 December 2026</div>
+
+<p>This policy explains what personal data the <strong>FamFit Reserve</strong> app processes, why, where it is stored and what rights you have. We process only what is needed for bookings to work. We do not sell your data, show ads or track your behaviour for advertising.</p>
+
+<h2>Who is responsible for the data</h2>
+<p>The app is operated by Michal Mokrý. For privacy matters, write to us at <a href="mailto:techlabdevpro@gmail.com">techlabdevpro@gmail.com</a>. More details about the operator are <a href="#operator">at the end of this page</a>.</p>
+<p>The app is used by service providers (such as trainers) and their clients. A provider is responsible for the data they keep about their clients, such as notes and appointment records. We only store it for them.</p>
+
+<h2>What data we process</h2>
+<div class="box">
+<h3>Account</h3>
+<ul>
+  <li><strong>Your email address</strong> is used to sign in and to reset your password. Other users do not see it.</li>
+  <li><strong>Your password</strong> is stored by Google only as a hash, from which it cannot be read. We do not know it.</li>
+  <li><strong>Your nickname and avatar</strong> are visible to people you are or were connected with in the app, and to people with whom you have a pending connection request.</li>
+  <li><strong>Account type, app language and registration date.</strong></li>
+</ul>
+<h3>Bookings and calendar</h3>
+<ul>
+  <li><strong>Bookings and group sessions</strong>: service, date, time, duration, price and status. They are visible to the client and their provider. Other clients see only that a time is taken and, for a group session, how many places are taken.</li>
+  <li><strong>A note with a booking and a message with a connection request</strong>, if you write one. They are visible to the provider they are meant for.</li>
+  <li><strong>Personal events</strong> that you add to your calendar. In the app, only you can see them.</li>
+</ul>
+<h3>Provider data</h3>
+<ul>
+  <li><strong>Profile</strong>: type of business, working hours, services, booking rules and the note for clients. It is visible to the provider's clients. They see prices only if the provider turns this on.</li>
+  <li><strong>Time off</strong>, such as holidays. Clients see only that the day cannot be booked.</li>
+  <li><strong>Private notes about clients.</strong> In the app, only the provider can see them.</li>
+  <li><strong>Pro subscription</strong>: type, validity and the store's purchase number. Payments are handled by Apple or Google. We do not receive your card details.</li>
+</ul>
+<h3>Technical data</h3>
+<ul>
+  <li><strong>A device identifier</strong> for delivering notifications.</li>
+  <li><strong>IP address and device type when you sign in.</strong> Google keeps them for several weeks to protect accounts from misuse.</li>
+  <li><strong>App authenticity check</strong> through Google Play Integrity or Apple App Attest. It prevents fake apps from getting to the data.</li>
+  <li><strong>The camera</strong> is used only to read a QR code. We do not store or send the image. On Android, the code is read by a Google component (ML Kit), which sends Google technical data about the device and about how it works, not the image.</li>
+  <li><strong>A copy of your schedule on your phone</strong>, so that you can see it without internet. It is removed when you uninstall the app.</li>
+</ul>
+</div>
+
+<h2>Health data</h2>
+<p>The app is not intended for keeping medical records. Write health information, such as an injury, in a note only when it is really needed for the appointment.</p>
+<p>A provider may record such information about a client only with the client's explicit consent. The client can ask the provider to show, correct or delete the notes.</p>
+
+<h2>Why we process the data</h2>
+<ul>
+  <li><strong>To run your account, bookings, appointment notifications and subscription.</strong> The legal basis is the contract on the use of the app (Art. 6(1)(b) GDPR). You can turn notifications off at any time in your phone settings.</li>
+  <li><strong>To keep the app secure</strong> and to be able to find and fix errors. The legal basis is our legitimate interest (Art. 6(1)(f) GDPR).</li>
+  <li><strong>Health data</strong>, if you enter it in the app yourself, is processed only with your explicit consent (Art. 9(2)(a) GDPR). You can withdraw it by email.</li>
+</ul>
+<p>We do not use automated decision-making or profiling.</p>
+
+<h2>Who receives the data</h2>
+<ul>
+  <li><strong>Your provider or client</strong>, to the extent described above.</li>
+  <li><strong>Google</strong>, which runs the database, server, sign-in and delivery of notifications for us (the Firebase service).</li>
+  <li><strong>Apple and Google</strong> as operators of the app stores and payments. Apple also delivers notifications to iPhones.</li>
+  <li><strong>Public authorities</strong>, if the law requires us to.</li>
+</ul>
+
+<h2>Where the data is stored</h2>
+<ul>
+  <li><strong>The database and server</strong> are in Zurich, Switzerland. Switzerland is not a member of the European Union, but the European Commission has recognised that it protects personal data adequately.</li>
+  <li><strong>Sign-in data</strong> (email address, password hash, IP address) is processed by Google in the USA. Notifications may also pass through servers outside the European Union.</li>
+</ul>
+<p>Google participates in the EU–US Data Privacy Framework and also uses standard contractual clauses for data transfers. Data is encrypted both when it is sent and when it is stored.</p>
+
+<h2>How long we keep the data</h2>
+<ul>
+  <li>We keep account data, bookings and the calendar for as long as you have an account.</li>
+  <li>Technical server logs without names and email addresses are usually deleted after 30 days.</li>
+  <li>When an account is deleted, its data disappears from the database immediately. It is removed from Google's backup systems within 180 days.</li>
+</ul>
+
+<h2 id="delete-account">Deleting your account and data</h2>
+<div class="box">
+<p><strong>In the app:</strong> Profile → Delete account. For security reasons you have to enter your password.</p>
+<p><strong>Without the app:</strong> write to us at <a href="mailto:techlabdevpro@gmail.com?subject=Delete%20account">techlabdevpro@gmail.com</a> from the email address you sign in with and put “Delete account” in the subject. We will delete the account within 30 days. You can also ask us to delete only some of your data.</p>
+<p><strong>If you are a client</strong>, your account, personal events, connections with providers and their notes about you, upcoming bookings and session sign-ups are deleted. The provider gets a message that they are cancelled. Past appointments stay in the provider's records, but without your name, note and account identifier.</p>
+<p><strong>If you are a provider</strong>, your account, profile, services, time off, notes about clients and all bookings and group sessions your clients had or have with you are deleted. Clients with an upcoming appointment get a message that it is cancelled.</p>
+<p><strong>Deleting your account does not cancel your Pro subscription.</strong> Cancel it in your App Store or Google Play settings, otherwise you will continue to be charged.</p>
+</div>
+
+<h2>Your rights</h2>
+<p>You can ask us to show you the data we have about you and give you a copy of it, to correct it, delete it, restrict its processing or transfer it elsewhere. You can object to processing and withdraw your consent. Just write to <a href="mailto:techlabdevpro@gmail.com">techlabdevpro@gmail.com</a>, we will reply within one month. For a provider's notes, contact the provider directly.</p>
+<p>If you think we handle your data incorrectly, you can lodge a complaint with the <a href="https://dataprotection.gov.sk">Office for Personal Data Protection of the Slovak Republic</a> or with the equivalent authority in the country where you live.</p>
+
+<h2>Children</h2>
+<p>The app is not intended for children under 16. If we find out that a younger child has created an account, we will delete it.</p>
+
+<h2>Changes to this policy</h2>
+<p>When we change this policy, we will publish the new version on this page and state when it takes effect. If the language versions differ, the Slovak one applies.</p>
+
+<h2 id="operator">About the operator</h2>
+<p>Michal Mokrý<br>
+Registration: Slovak Trade Register (Živnostenský register), Okresný úrad Prievidza, number 340-54412<br>
+Email: <a href="mailto:techlabdevpro@gmail.com">techlabdevpro@gmail.com</a><br>
+Address and phone number: on the app's page in the <a href="https://apps.apple.com/ie/app/id6808959840">App Store</a>, under Provider. The address is also on <a href="https://play.google.com/store/apps/details?id=com.famfit.reserve&amp;hl=en">Google Play</a>, under About the developer.</p>
+<p>Supervisory authority for the service: Slovak Trade Inspection (Slovenská obchodná inšpekcia), Inšpektorát SOI pre Trenčiansky kraj, Hurbanova 59, 911&nbsp;01 Trenčín, Slovakia</p>
+
+<footer>© 2026 FamFit Reserve. All rights reserved.</footer>
+</section>
+
+<section id="de" lang="de" data-title="Datenschutzerklärung — FamFit Reserve">
+<h1>Datenschutzerklärung</h1>
+<div class="updated">App FamFit Reserve · Gültig ab: 30. Dezember 2026</div>
+
+<p>Diese Erklärung beschreibt, welche personenbezogenen Daten die App <strong>FamFit Reserve</strong> verarbeitet, warum, wo sie gespeichert sind und welche Rechte Sie haben. Wir verarbeiten nur, was für Buchungen nötig ist. Wir verkaufen Ihre Daten nicht, zeigen keine Werbung und verfolgen Ihr Verhalten nicht zu Werbezwecken.</p>
+
+<h2>Wer für die Daten verantwortlich ist</h2>
+<p>Betreiber der App ist Michal Mokrý. In Fragen des Datenschutzes schreiben Sie uns an <a href="mailto:techlabdevpro@gmail.com">techlabdevpro@gmail.com</a>. Weitere Angaben zum Betreiber finden Sie <a href="#betreiber">am Ende dieser Seite</a>.</p>
+<p>Die App nutzen Anbieter von Dienstleistungen (zum Beispiel Trainer) und ihre Kunden. Für die Daten, die ein Anbieter über seine Kunden führt, zum Beispiel Notizen und Terminübersichten, ist er selbst verantwortlich. Wir speichern sie nur für ihn.</p>
+
+<h2>Welche Daten wir verarbeiten</h2>
+<div class="box">
+<h3>Konto</h3>
+<ul>
+  <li><strong>Ihre E-Mail-Adresse</strong> dient zur Anmeldung und zum Zurücksetzen des Passworts. Andere Nutzer sehen sie nicht.</li>
+  <li><strong>Ihr Passwort</strong> speichert Google nur als Hashwert, aus dem es sich nicht auslesen lässt. Wir kennen es nicht.</li>
+  <li><strong>Ihren Spitznamen und Avatar</strong> sehen Personen, mit denen Sie in der App verbunden sind oder waren, und Personen, mit denen eine Verbindungsanfrage offen ist.</li>
+  <li><strong>Kontotyp, Sprache der App und Registrierungsdatum.</strong></li>
+</ul>
+<h3>Buchungen und Kalender</h3>
+<ul>
+  <li><strong>Buchungen und Gruppentermine</strong>: Leistung, Datum, Uhrzeit, Dauer, Preis und Status. Der Kunde und sein Anbieter sehen sie. Andere Kunden sehen nur, dass die Zeit belegt ist, und bei einem Gruppentermin die Zahl der belegten Plätze.</li>
+  <li><strong>Eine Notiz zur Buchung und eine Nachricht zur Verbindungsanfrage</strong>, falls Sie sie schreiben. Der Anbieter, für den sie bestimmt sind, sieht sie.</li>
+  <li><strong>Persönliche Einträge</strong>, die Sie in Ihren Kalender eintragen. In der App sehen nur Sie sie.</li>
+</ul>
+<h3>Daten des Anbieters</h3>
+<ul>
+  <li><strong>Profil</strong>: Art der Tätigkeit, Arbeitszeiten, Leistungen, Buchungsregeln und Notiz für Kunden. Die Kunden des Anbieters sehen es. Preise sehen sie nur, wenn der Anbieter das einschaltet.</li>
+  <li><strong>Abwesenheit</strong>, zum Beispiel Urlaub. Kunden sehen nur, dass an diesem Tag keine Buchung möglich ist.</li>
+  <li><strong>Private Notizen zu Kunden.</strong> In der App sieht sie nur der Anbieter.</li>
+  <li><strong>Pro-Abo</strong>: Art, Gültigkeit und Kaufnummer des Stores. Die Zahlung wickelt Apple oder Google ab. Ihre Kartendaten erhalten wir nicht.</li>
+</ul>
+<h3>Technische Daten</h3>
+<ul>
+  <li><strong>Eine Gerätekennung</strong> für die Zustellung von Benachrichtigungen.</li>
+  <li><strong>IP-Adresse und Gerätetyp bei der Anmeldung.</strong> Google bewahrt sie einige Wochen auf, um Konten vor Missbrauch zu schützen.</li>
+  <li><strong>Echtheitsprüfung der App</strong> über Google Play Integrity oder Apple App Attest. Sie verhindert, dass gefälschte Apps an die Daten gelangen.</li>
+  <li><strong>Die Kamera</strong> nutzen wir nur zum Lesen eines QR-Codes. Das Bild speichern und senden wir nicht. Unter Android liest den Code eine Komponente von Google (ML Kit), die technische Daten über das Gerät und über ihre eigene Funktion an Google sendet, nicht das Bild.</li>
+  <li><strong>Eine Kopie des Terminplans auf Ihrem Telefon</strong>, damit Sie ihn auch ohne Internet sehen. Sie wird entfernt, wenn Sie die App deinstallieren.</li>
+</ul>
+</div>
+
+<h2>Gesundheitsdaten</h2>
+<p>Die App ist nicht für die Führung von Gesundheitsakten bestimmt. Schreiben Sie eine Angabe zur Gesundheit, zum Beispiel zu einer Verletzung, nur dann in eine Notiz, wenn sie für den Termin wirklich nötig ist.</p>
+<p>Ein Anbieter darf eine solche Angabe über einen Kunden nur mit dessen ausdrücklicher Einwilligung festhalten. Der Kunde kann verlangen, dass der Anbieter ihm die Notizen zeigt, sie berichtigt oder löscht.</p>
+
+<h2>Warum wir die Daten verarbeiten</h2>
+<ul>
+  <li><strong>Damit Ihr Konto, Buchungen, Benachrichtigungen zu Terminen und das Abo funktionieren.</strong> Rechtsgrundlage ist der Vertrag über die Nutzung der App (Art. 6 Abs. 1 lit. b DSGVO). Benachrichtigungen können Sie jederzeit in den Einstellungen Ihres Telefons ausschalten.</li>
+  <li><strong>Damit die App sicher ist</strong> und wir Fehler finden und beheben können. Rechtsgrundlage ist unser berechtigtes Interesse (Art. 6 Abs. 1 lit. f DSGVO).</li>
+  <li><strong>Gesundheitsdaten</strong>, falls Sie sie selbst in die App eingeben, verarbeiten wir nur mit Ihrer ausdrücklichen Einwilligung (Art. 9 Abs. 2 lit. a DSGVO). Sie können sie per E-Mail widerrufen.</li>
+</ul>
+<p>Automatisierte Entscheidungen und Profiling nutzen wir nicht.</p>
+
+<h2>Wer die Daten erhält</h2>
+<ul>
+  <li><strong>Ihr Anbieter oder Kunde</strong> im oben beschriebenen Umfang.</li>
+  <li><strong>Google</strong>, das für uns Datenbank, Server, Anmeldung und Zustellung von Benachrichtigungen betreibt (Dienst Firebase).</li>
+  <li><strong>Apple und Google</strong> als Betreiber der App-Stores und der Zahlungen. Apple stellt auch Benachrichtigungen auf dem iPhone zu.</li>
+  <li><strong>Behörden</strong>, wenn uns das Gesetz dazu verpflichtet.</li>
+</ul>
+
+<h2>Wo die Daten gespeichert sind</h2>
+<ul>
+  <li><strong>Datenbank und Server</strong> stehen in Zürich in der Schweiz. Die Schweiz ist kein Mitglied der Europäischen Union, die Europäische Kommission hat aber anerkannt, dass sie personenbezogene Daten angemessen schützt.</li>
+  <li><strong>Anmeldedaten</strong> (E-Mail-Adresse, Hashwert des Passworts, IP-Adresse) verarbeitet Google in den USA. Auch Benachrichtigungen können über Server außerhalb der Europäischen Union laufen.</li>
+</ul>
+<p>Google nimmt am Datenschutzrahmen EU-USA (Data Privacy Framework) teil und verwendet für die Übermittlung zusätzlich Standardvertragsklauseln. Die Daten werden verschlüsselt übertragen und gespeichert.</p>
+
+<h2>Wie lange wir die Daten aufbewahren</h2>
+<ul>
+  <li>Kontodaten, Buchungen und den Kalender bewahren wir auf, solange Sie ein Konto haben.</li>
+  <li>Technische Serverprotokolle ohne Namen und E-Mail-Adressen werden in der Regel nach 30 Tagen gelöscht.</li>
+  <li>Nach dem Löschen des Kontos verschwinden die Daten sofort aus der Datenbank. Aus den Sicherungssystemen von Google werden sie spätestens nach 180 Tagen entfernt.</li>
+</ul>
+
+<h2 id="konto-loeschen">Konto und Daten löschen</h2>
+<div class="box">
+<p><strong>In der App:</strong> Profil → Konto löschen. Aus Sicherheitsgründen müssen Sie Ihr Passwort eingeben.</p>
+<p><strong>Ohne die App:</strong> Schreiben Sie uns an <a href="mailto:techlabdevpro@gmail.com?subject=Konto%20l%C3%B6schen">techlabdevpro@gmail.com</a> von der E-Mail-Adresse, mit der Sie sich anmelden, mit dem Betreff „Konto löschen“. Wir löschen das Konto innerhalb von 30 Tagen. Sie können auch verlangen, dass wir nur bestimmte Daten löschen.</p>
+<p><strong>Wenn Sie Kunde sind</strong>, werden Ihr Konto, Ihre persönlichen Einträge, Ihre Verbindungen zu Anbietern samt deren Notizen über Sie, Ihre kommenden Buchungen und Ihre Anmeldungen zu Terminen gelöscht. Der Anbieter erhält eine Nachricht, dass sie storniert sind. Vergangene Termine bleiben in seinen Unterlagen, aber ohne Ihren Namen, Ihre Notiz und Ihre Kontokennung.</p>
+<p><strong>Wenn Sie Anbieter sind</strong>, werden Ihr Konto, Ihr Profil, Ihre Leistungen, Abwesenheiten, Notizen zu Kunden und alle Buchungen und Gruppentermine gelöscht, die Kunden bei Ihnen hatten oder haben. Kunden mit einem kommenden Termin erhalten eine Nachricht, dass er storniert ist.</p>
+<p><strong>Das Pro-Abo wird durch das Löschen des Kontos nicht gekündigt.</strong> Kündigen Sie es in den Einstellungen des App Store oder von Google Play, sonst wird es weiter abgerechnet.</p>
+</div>
+
+<h2>Ihre Rechte</h2>
+<p>Sie können verlangen, dass wir Ihnen die Daten zeigen, die wir über Sie haben, Ihnen eine Kopie davon geben, sie berichtigen, löschen, ihre Verarbeitung einschränken oder sie an eine andere Stelle übertragen. Sie können der Verarbeitung widersprechen und Ihre Einwilligung widerrufen. Schreiben Sie einfach an <a href="mailto:techlabdevpro@gmail.com">techlabdevpro@gmail.com</a>, wir antworten spätestens innerhalb eines Monats. Geht es um Notizen eines Anbieters, wenden Sie sich direkt an ihn.</p>
+<p>Wenn Sie meinen, dass wir mit Ihren Daten nicht richtig umgehen, können Sie sich beim <a href="https://dataprotection.gov.sk">Amt für den Schutz personenbezogener Daten der Slowakischen Republik</a> oder bei der entsprechenden Behörde des Landes beschweren, in dem Sie leben.</p>
+
+<h2>Kinder</h2>
+<p>Die App ist nicht für Kinder unter 16 Jahren bestimmt. Wenn wir feststellen, dass ein jüngeres Kind ein Konto erstellt hat, löschen wir es.</p>
+
+<h2>Änderungen dieser Erklärung</h2>
+<p>Wenn wir diese Erklärung ändern, veröffentlichen wir die neue Fassung auf dieser Seite und geben an, ab wann sie gilt. Weichen die Sprachfassungen voneinander ab, gilt die slowakische.</p>
+
+<h2 id="betreiber">Angaben zum Betreiber</h2>
+<p>Michal Mokrý<br>
+Registereintrag: Slowakisches Gewerberegister (Živnostenský register), Okresný úrad Prievidza, Nummer 340-54412<br>
+E-Mail: <a href="mailto:techlabdevpro@gmail.com">techlabdevpro@gmail.com</a><br>
+Anschrift und Telefonnummer: auf der Seite der App im <a href="https://apps.apple.com/de/app/id6808959840">App Store</a> unter „Anbieter“. Die Anschrift steht auch bei <a href="https://play.google.com/store/apps/details?id=com.famfit.reserve&amp;hl=de">Google Play</a> unter „Informationen zum Entwickler“.</p>
+<p>Aufsichtsbehörde für die Dienste: Slowakische Handelsinspektion (Slovenská obchodná inšpekcia), Inšpektorát SOI pre Trenčiansky kraj, Hurbanova 59, 911&nbsp;01 Trenčín, Slowakei</p>
+
+<footer>© 2026 FamFit Reserve. Alle Rechte vorbehalten.</footer>
+</section>
+
+<section id="fr" lang="fr" data-title="Politique de confidentialité — FamFit Reserve">
+<h1>Politique de confidentialité</h1>
+<div class="updated">Application FamFit Reserve · En vigueur à partir du&nbsp;: 30 décembre 2026</div>
+
+<p>Cette politique explique quelles données personnelles l'application <strong>FamFit Reserve</strong> traite, pourquoi, où elles sont stockées et quels sont vos droits. Nous ne traitons que ce qui est nécessaire au fonctionnement des réservations. Nous ne vendons pas vos données, n'affichons pas de publicité et ne suivons pas votre comportement à des fins publicitaires.</p>
+
+<h2>Qui est responsable des données</h2>
+<p>L'application est exploitée par Michal Mokrý. Pour toute question sur la confidentialité, écrivez-nous à <a href="mailto:techlabdevpro@gmail.com">techlabdevpro@gmail.com</a>. D'autres informations sur l'exploitant figurent <a href="#exploitant">à la fin de cette page</a>.</p>
+<p>L'application est utilisée par des prestataires de services (par exemple des entraîneurs) et leurs clients. Le prestataire est responsable des données qu'il conserve sur ses clients, par exemple les notes et l'historique des rendez-vous. Nous ne faisons que les stocker pour lui.</p>
+
+<h2>Quelles données nous traitons</h2>
+<div class="box">
+<h3>Compte</h3>
+<ul>
+  <li><strong>Votre adresse e-mail</strong> sert à vous connecter et à réinitialiser votre mot de passe. Les autres utilisateurs ne la voient pas.</li>
+  <li><strong>Votre mot de passe</strong> est conservé par Google uniquement sous forme d'empreinte, à partir de laquelle il est impossible de le lire. Nous ne le connaissons pas.</li>
+  <li><strong>Votre pseudo et votre avatar</strong> sont visibles par les personnes avec lesquelles vous êtes ou avez été en lien dans l'application, et par celles avec lesquelles une demande d'accès est en attente.</li>
+  <li><strong>Le type de compte, la langue de l'application et la date d'inscription.</strong></li>
+</ul>
+<h3>Réservations et agenda</h3>
+<ul>
+  <li><strong>Les réservations et les séances de groupe</strong>&nbsp;: service, date, heure, durée, prix et statut. Elles sont visibles par le client et son prestataire. Les autres clients voient seulement que le créneau est pris et, pour une séance de groupe, le nombre de places prises.</li>
+  <li><strong>La note d'une réservation et le message d'une demande d'accès</strong>, si vous en écrivez. Ils sont visibles par le prestataire auquel ils sont destinés.</li>
+  <li><strong>Les événements personnels</strong> que vous ajoutez à votre agenda. Dans l'application, vous seul les voyez.</li>
+</ul>
+<h3>Données du prestataire</h3>
+<ul>
+  <li><strong>Le profil</strong>&nbsp;: type d'activité, horaires de travail, services, règles de réservation et note pour les clients. Il est visible par les clients du prestataire. Ils ne voient les prix que si le prestataire l'active.</li>
+  <li><strong>Les absences</strong>, par exemple les congés. Les clients voient seulement qu'il est impossible de réserver ce jour-là.</li>
+  <li><strong>Les notes privées sur les clients.</strong> Dans l'application, seul le prestataire les voit.</li>
+  <li><strong>L'abonnement Pro</strong>&nbsp;: type, validité et numéro d'achat de la boutique. Le paiement est traité par Apple ou Google. Nous ne recevons pas les données de votre carte.</li>
+</ul>
+<h3>Données techniques</h3>
+<ul>
+  <li><strong>Un identifiant de l'appareil</strong> pour l'envoi des notifications.</li>
+  <li><strong>L'adresse IP et le type d'appareil lors de la connexion.</strong> Google les conserve quelques semaines pour protéger les comptes contre les abus.</li>
+  <li><strong>La vérification de l'authenticité de l'application</strong> via Google Play Integrity ou Apple App Attest. Elle empêche de fausses applications d'accéder aux données.</li>
+  <li><strong>L'appareil photo</strong> sert uniquement à lire un QR code. Nous n'enregistrons pas l'image et ne l'envoyons pas. Sur Android, le code est lu par un composant de Google (ML Kit), qui envoie à Google des données techniques sur l'appareil et sur son propre fonctionnement, mais pas l'image.</li>
+  <li><strong>Une copie de votre agenda sur votre téléphone</strong>, pour que vous puissiez le consulter même sans internet. Elle est supprimée lorsque vous désinstallez l'application.</li>
+</ul>
+</div>
+
+<h2>Données de santé</h2>
+<p>L'application n'est pas destinée à la tenue de dossiers médicaux. N'écrivez une information de santé, par exemple une blessure, dans une note que si elle est vraiment nécessaire au rendez-vous.</p>
+<p>Un prestataire ne peut noter une telle information sur un client qu'avec le consentement explicite de celui-ci. Le client peut lui demander de lui montrer les notes, de les corriger ou de les supprimer.</p>
+
+<h2>Pourquoi nous traitons les données</h2>
+<ul>
+  <li><strong>Pour faire fonctionner votre compte, les réservations, les notifications de rendez-vous et l'abonnement.</strong> La base légale est le contrat d'utilisation de l'application (article&nbsp;6, paragraphe&nbsp;1, point&nbsp;b), du RGPD). Vous pouvez désactiver les notifications à tout moment dans les réglages de votre téléphone.</li>
+  <li><strong>Pour assurer la sécurité de l'application</strong> et pouvoir trouver et corriger les erreurs. La base légale est notre intérêt légitime (article&nbsp;6, paragraphe&nbsp;1, point&nbsp;f), du RGPD).</li>
+  <li><strong>Les données de santé</strong>, si vous les saisissez vous-même dans l'application, ne sont traitées qu'avec votre consentement explicite (article&nbsp;9, paragraphe&nbsp;2, point&nbsp;a), du RGPD). Vous pouvez le retirer par e-mail.</li>
+</ul>
+<p>Nous n'utilisons ni décision automatisée ni profilage.</p>
+
+<h2>Qui reçoit les données</h2>
+<ul>
+  <li><strong>Votre prestataire ou votre client</strong>, dans la mesure décrite ci-dessus.</li>
+  <li><strong>Google</strong>, qui exploite pour nous la base de données, le serveur, la connexion et l'envoi des notifications (service Firebase).</li>
+  <li><strong>Apple et Google</strong> en tant qu'exploitants des boutiques d'applications et des paiements. Apple achemine aussi les notifications sur iPhone.</li>
+  <li><strong>Les autorités</strong>, si la loi nous y oblige.</li>
+</ul>
+
+<h2>Où les données sont stockées</h2>
+<ul>
+  <li><strong>La base de données et le serveur</strong> se trouvent à Zurich, en Suisse. La Suisse n'est pas membre de l'Union européenne, mais la Commission européenne a reconnu qu'elle protège les données personnelles de manière adéquate.</li>
+  <li><strong>Les données de connexion</strong> (adresse e-mail, empreinte du mot de passe, adresse IP) sont traitées par Google aux États-Unis. Les notifications peuvent aussi passer par des serveurs situés hors de l'Union européenne.</li>
+</ul>
+<p>Google adhère au cadre de protection des données UE–États-Unis (Data Privacy Framework) et utilise aussi des clauses contractuelles types pour les transferts. Les données sont chiffrées pendant leur transfert et leur stockage.</p>
+
+<h2>Combien de temps nous conservons les données</h2>
+<ul>
+  <li>Nous conservons les données du compte, les réservations et l'agenda tant que vous avez un compte.</li>
+  <li>Les journaux techniques du serveur, sans noms ni adresses e-mail, sont en général supprimés après 30&nbsp;jours.</li>
+  <li>Après la suppression du compte, les données disparaissent immédiatement de la base de données. Elles sont retirées des systèmes de sauvegarde de Google dans un délai maximal de 180&nbsp;jours.</li>
+</ul>
+
+<h2 id="supprimer-le-compte">Suppression du compte et des données</h2>
+<div class="box">
+<p><strong>Dans l'application&nbsp;:</strong> Profil → Supprimer le compte. Pour des raisons de sécurité, vous devez saisir votre mot de passe.</p>
+<p><strong>Sans l'application&nbsp;:</strong> écrivez-nous à <a href="mailto:techlabdevpro@gmail.com?subject=Suppression%20du%20compte">techlabdevpro@gmail.com</a> depuis l'adresse e-mail avec laquelle vous vous connectez, en indiquant «&nbsp;Suppression du compte&nbsp;» en objet. Nous supprimerons le compte sous 30&nbsp;jours. Vous pouvez aussi demander la suppression d'une partie seulement de vos données.</p>
+<p><strong>Si vous êtes client</strong>, votre compte, vos événements personnels, vos liens avec les prestataires ainsi que leurs notes vous concernant, vos réservations à venir et vos inscriptions aux séances sont supprimés. Le prestataire reçoit un message indiquant qu'elles sont annulées. Les rendez-vous passés restent dans ses dossiers, mais sans votre nom, votre note ni l'identifiant de votre compte.</p>
+<p><strong>Si vous êtes prestataire</strong>, votre compte, votre profil, vos services, vos absences, vos notes sur les clients et toutes les réservations et séances de groupe que vos clients avaient ou ont chez vous sont supprimés. Les clients qui ont un rendez-vous à venir reçoivent un message indiquant qu'il est annulé.</p>
+<p><strong>La suppression du compte ne résilie pas l'abonnement Pro.</strong> Résiliez-le dans les réglages de l'App Store ou de Google Play, sinon il continuera d'être facturé.</p>
+</div>
+
+<h2>Vos droits</h2>
+<p>Vous pouvez nous demander de vous montrer les données que nous avons sur vous et de vous en remettre une copie, de les corriger, de les supprimer, d'en limiter le traitement ou de les transférer ailleurs. Vous pouvez vous opposer au traitement et retirer votre consentement. Il suffit d'écrire à <a href="mailto:techlabdevpro@gmail.com">techlabdevpro@gmail.com</a>, nous répondrons dans un délai d'un mois au plus tard. S'il s'agit des notes d'un prestataire, adressez-vous directement à lui.</p>
+<p>Si vous pensez que nous traitons vos données de manière incorrecte, vous pouvez introduire une réclamation auprès de l'<a href="https://dataprotection.gov.sk">Office pour la protection des données à caractère personnel de la République slovaque</a> ou de l'autorité équivalente du pays où vous vivez.</p>
+
+<h2>Enfants</h2>
+<p>L'application n'est pas destinée aux enfants de moins de 16&nbsp;ans. Si nous constatons qu'un enfant plus jeune a créé un compte, nous le supprimerons.</p>
+
+<h2>Modifications de cette politique</h2>
+<p>Lorsque nous modifions cette politique, nous publions la nouvelle version sur cette page et indiquons sa date d'entrée en vigueur. Si les versions linguistiques diffèrent, la version slovaque prévaut.</p>
+
+<h2 id="exploitant">À propos de l'exploitant</h2>
+<p>Michal Mokrý<br>
+Immatriculation&nbsp;: registre slovaque des métiers (Živnostenský register), Okresný úrad Prievidza, numéro 340-54412<br>
+E-mail&nbsp;: <a href="mailto:techlabdevpro@gmail.com">techlabdevpro@gmail.com</a><br>
+Adresse et numéro de téléphone&nbsp;: sur la page de l'application dans l'<a href="https://apps.apple.com/fr/app/id6808959840">App Store</a>, sous «&nbsp;Fournisseur&nbsp;». L'adresse figure aussi sur <a href="https://play.google.com/store/apps/details?id=com.famfit.reserve&amp;hl=fr">Google Play</a>, sous «&nbsp;À propos du développeur&nbsp;».</p>
+<p>Autorité de contrôle des services&nbsp;: Inspection slovaque du commerce (Slovenská obchodná inšpekcia), Inšpektorát SOI pre Trenčiansky kraj, Hurbanova 59, 911&nbsp;01 Trenčín, Slovaquie</p>
+
+<footer>© 2026 FamFit Reserve. Tous droits réservés.</footer>
+</section>
+
+<script>
+// Ukáže len jeden jazyk: ten z odkazu (#de alebo časť v tom jazyku, napríklad
+// #zmazanie-uctu), inak jazyk prehliadača. Bez skriptu sú na stránke všetky.
+(function () {
+  function browserSection() {
+    var wanted = navigator.languages || [navigator.language || ""];
+    for (var i = 0; i < wanted.length; i++) {
+      var code = wanted[i].slice(0, 2).toLowerCase();
+      var section = document.getElementById(code === "cs" ? "sk" : code);
+      if (section) return section;
+    }
+    return document.getElementById("en");
+  }
+
+  function show() {
+    var target = document.getElementById(location.hash.slice(1));
+    var current = target ? target.closest("section") : browserSection();
+    document.querySelectorAll("section").forEach(function (section) {
+      section.hidden = section !== current;
+    });
+    document.querySelectorAll("nav a").forEach(function (link) {
+      if (link.lang === current.id) link.setAttribute("aria-current", "true");
+      else link.removeAttribute("aria-current");
+    });
+    document.documentElement.lang = current.id;
+    document.title = current.getAttribute("data-title");
+    if (target === current) window.scrollTo(0, 0);
+    else if (target) target.scrollIntoView();
+  }
+
+  window.addEventListener("hashchange", show);
+  show();
+})();
+</script>
 
 </body>
 </html>
